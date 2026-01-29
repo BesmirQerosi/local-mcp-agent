@@ -1,0 +1,11 @@
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+langchain-ollama==0.1.3
+langchain-text-splitters==0.2.4
+pypdf==4.3.1
+duckduckgo-search==6.2.4
+openmeteo-requests
+requests
+streamlit
+pydantic<2.0.0

@@ -1,0 +1,13 @@
+chat_history.db
+my_notes.txt
+
+venv/
+__pycache__/
+*.pyc
+
+client/node_modules/
+client/dist/
+client/.env
+
+.DS_Store
+.env
